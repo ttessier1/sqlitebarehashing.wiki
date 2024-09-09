@@ -1,5 +1,7 @@
 Welcome to the sqlitebarehashing wiki!
 
+Join me at https://discord.gg/KK6GvjxhAZ
+
 To build, a version of sqlite3.lib that matches the bitness of the output library should be obtained from:
 https://www.sqlite.org/ by either building from source, or using a prebuilt library.
 
